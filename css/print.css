@@ -1,0 +1,5 @@
+@media print {
+  .topbar, .rail, .rail-overlay, .bottom-bar, .modal-root, .toast-root { display: none !important; }
+  body { background: #ffffff !important; color: #000000 !important; }
+  .stage { padding: 0 !important; max-width: none !important; }
+}
